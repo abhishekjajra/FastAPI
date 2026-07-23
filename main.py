@@ -6,7 +6,7 @@ app = FastAPI()
 
 @app.get("/") #-----> this is path 
 def home():
-    return {"Hello haramkhoro"}
+    return {"message":"Hello haramkhoro"}
 
 # about page 
 @app.get("/about")
@@ -38,7 +38,7 @@ def get_game(name:str = "GTA Vice City"):   # for show default value
 @app.get("/age")
 def get_age(age: int= 18):
     if age < 18:
-        return{"under age"}
+        return{"message":"under age"}
     else:
         return{"age":age}
     
